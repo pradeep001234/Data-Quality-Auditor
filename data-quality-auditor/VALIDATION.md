@@ -1,0 +1,1 @@
+All Python source files passed AST syntax validation. Runtime tests were not executed: pandas is not installed in the execution environment and dependency downloads were blocked by network DNS restrictions. Run pip install -e ".[dev]" then pytest -q locally. No generated audit results are claimed.

@@ -1,0 +1,127 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>Data quality audit</title><style>body{font:16px system-ui;max-width:1100px;margin:40px auto;padding:20px;color:#183047}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccd;padding:10px;text-align:left}h1{color:#096b70}pre{white-space:pre-wrap}</style>
+<h1>Data quality audit</h1><h2>Health: 78.75 / 100</h2>
+<p>10 records · 4 columns</p>
+<p>Signals do not reduce the score. Record numbers start at 1, excluding the header. Samples are capped at 10.</p>
+<table><tr><th>Check</th><th>Column</th><th>Category</th><th>Count</th><th>Sample records</th></tr><tr><td>constant</td><td>market</td><td>signal</td><td>10</td><td>[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]</td></tr><tr><td>constant</td><td>commodity</td><td>signal</td><td>10</td><td>[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]</td></tr><tr><td>invalid_date</td><td>arrival_date</td><td>quality</td><td>2</td><td>[7, 8]</td></tr><tr><td>missing</td><td>modal_price</td><td>quality</td><td>2</td><td>[7, 9]</td></tr><tr><td>invalid_numeric</td><td>modal_price</td><td>quality</td><td>1</td><td>[8]</td></tr><tr><td>iqr_outlier</td><td>modal_price</td><td>signal</td><td>1</td><td>[6]</td></tr><tr><td>duplicate</td><td>(row)</td><td>quality</td><td>1</td><td>[10]</td></tr></table>
+<h2>Complete audit details</h2><pre>{
+  &quot;rows&quot;: 10,
+  &quot;columns&quot;: 4,
+  &quot;health_score&quot;: 78.75,
+  &quot;bad_cells&quot;: 5,
+  &quot;duplicate_rows&quot;: 1,
+  &quot;column_summary&quot;: [
+    {
+      &quot;column&quot;: &quot;market&quot;,
+      &quot;missing&quot;: 0,
+      &quot;distinct&quot;: 1
+    },
+    {
+      &quot;column&quot;: &quot;commodity&quot;,
+      &quot;missing&quot;: 0,
+      &quot;distinct&quot;: 1
+    },
+    {
+      &quot;column&quot;: &quot;arrival_date&quot;,
+      &quot;missing&quot;: 0,
+      &quot;distinct&quot;: 9
+    },
+    {
+      &quot;column&quot;: &quot;modal_price&quot;,
+      &quot;missing&quot;: 2,
+      &quot;distinct&quot;: 7
+    }
+  ],
+  &quot;findings&quot;: [
+    {
+      &quot;check&quot;: &quot;constant&quot;,
+      &quot;column&quot;: &quot;market&quot;,
+      &quot;category&quot;: &quot;signal&quot;,
+      &quot;count&quot;: 10,
+      &quot;sample_records&quot;: [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      &quot;check&quot;: &quot;constant&quot;,
+      &quot;column&quot;: &quot;commodity&quot;,
+      &quot;category&quot;: &quot;signal&quot;,
+      &quot;count&quot;: 10,
+      &quot;sample_records&quot;: [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      &quot;check&quot;: &quot;invalid_date&quot;,
+      &quot;column&quot;: &quot;arrival_date&quot;,
+      &quot;category&quot;: &quot;quality&quot;,
+      &quot;count&quot;: 2,
+      &quot;sample_records&quot;: [
+        7,
+        8
+      ]
+    },
+    {
+      &quot;check&quot;: &quot;missing&quot;,
+      &quot;column&quot;: &quot;modal_price&quot;,
+      &quot;category&quot;: &quot;quality&quot;,
+      &quot;count&quot;: 2,
+      &quot;sample_records&quot;: [
+        7,
+        9
+      ]
+    },
+    {
+      &quot;check&quot;: &quot;invalid_numeric&quot;,
+      &quot;column&quot;: &quot;modal_price&quot;,
+      &quot;category&quot;: &quot;quality&quot;,
+      &quot;count&quot;: 1,
+      &quot;sample_records&quot;: [
+        8
+      ]
+    },
+    {
+      &quot;check&quot;: &quot;iqr_outlier&quot;,
+      &quot;column&quot;: &quot;modal_price&quot;,
+      &quot;category&quot;: &quot;signal&quot;,
+      &quot;count&quot;: 1,
+      &quot;sample_records&quot;: [
+        6
+      ]
+    },
+    {
+      &quot;check&quot;: &quot;duplicate&quot;,
+      &quot;column&quot;: &quot;(row)&quot;,
+      &quot;category&quot;: &quot;quality&quot;,
+      &quot;count&quot;: 1,
+      &quot;sample_records&quot;: [
+        10
+      ]
+    }
+  ],
+  &quot;date_format&quot;: &quot;%d/%m/%Y&quot;,
+  &quot;date_columns&quot;: [
+    &quot;arrival_date&quot;
+  ],
+  &quot;numeric_columns&quot;: [
+    &quot;modal_price&quot;
+  ]
+}</pre></html>

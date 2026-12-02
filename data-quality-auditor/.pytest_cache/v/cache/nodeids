@@ -1,0 +1,9 @@
+[
+  "tests/test_auditor.py::test_dates_and_outliers",
+  "tests/test_auditor.py::test_empty",
+  "tests/test_auditor.py::test_excel_and_csv",
+  "tests/test_auditor.py::test_html_escapes",
+  "tests/test_auditor.py::test_missing_duplicates_score_and_no_mutation",
+  "tests/test_auditor.py::test_signals_do_not_penalize",
+  "tests/test_auditor.py::test_unknown_column"
+]

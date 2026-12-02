@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "study-data-quality-auditor"
+version = "0.1.0"
+description = "Small, explainable CSV and Excel quality auditor"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.2,<4", "openpyxl>=3.1,<4"]
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+[project.scripts]
+dq-audit = "auditor.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
